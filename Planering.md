@@ -1,7 +1,6 @@
 ## **Idébeskrivning:**
 Min sida är en skoaffär. På startsidan ska man se scroll lista med skor och deras pris i små rutor. Man ska kunna klicka på en ruta och komma till en delsida där man får se mer specifikationer på skon, man ska även kunna ändra storlek/färg och lägga till den i en kundvagn. Klickar man på kundvagns knappen uppe i vänstra hörnet kommer man till en ny sida och får se vad man har i kundvagnen, vad det kostar och så kan man välja att köpa det.
 
-![]("C:\Users\lukas.persson5\Documents\GitHub\slutprojekt-webbutveckling\misc\IMG_0334.JPG")
 
 ## **Sidtyper:**
 Startsida med en lista med alla skor.
