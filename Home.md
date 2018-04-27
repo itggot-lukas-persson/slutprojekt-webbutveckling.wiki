@@ -1,8 +1,8 @@
 # Utvecklingsdagbok-Slutprojekt-Lukas Persson
 
 ### v15
-###  Vad gick bra?
-Att komma på en bra idé för vad min sida skulle vara och göra.
+### Vad vad gjorde jag idag?
+Kom på en bra idé för vad min sida skulle vara och göra.
 
 ### Vad gick mindre bra?
 Att skissa något unikt/orginellt som jag blev nöjd med.
@@ -11,8 +11,8 @@ Att skissa något unikt/orginellt som jag blev nöjd med.
 Göra klart skisserna och planeringen.
 
 ### v16
-### Vad gick bra?
-Att göra klart alla skisser för min sida.
+### Vad vad gjorde jag idag?
+Gjorde klart mina skisser och skrev det mesta på min planering.
 
 ### Vad gick mindre bra?
 att inte göra skissen för detaljerad så att jag han klart.
@@ -21,8 +21,9 @@ att inte göra skissen för detaljerad så att jag han klart.
 Visa för läraren + studybuddy, lämna in planeringen, börja skriva sidan på datorn.
 
 ### v17
-###  Vad gick bra?
-Lyckades göra klart planeringen och få den godkänd av lärare och min studybuddy.
+###  Vad vad gjorde jag idag?
+Lyckades göra klart planeringen och få den godkänd av lärare och min studybuddy, skapade de html dokument jag behövde och gjorde dem till stasis + länkade min css.
+
 ### Vad gick mindre bra?
 Lyckades inte länka in bilden i min planering, oklart problem.
 
