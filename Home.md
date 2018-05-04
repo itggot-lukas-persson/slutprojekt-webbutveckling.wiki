@@ -29,3 +29,13 @@ Lyckades inte länka in bilden i min planering, oklart problem.
 
 ### Vad ska jag göra nästa gång?
 Försöka fixa planerings bilden och börja på min sida i datorn.
+
+### v18
+### Vad vad gjorde jag idag?
+Började på min sida, skapade grid och mediaquery för viewporten och även början på headern.
+
+### Vad gick mindre bra?
+Att hinna göra mer på headern, långsamt arbete.
+
+### Vad ska jag göra nästa gång?
+Fortsätta främst på headern och resten av sidan.
