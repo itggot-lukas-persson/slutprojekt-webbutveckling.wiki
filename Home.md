@@ -39,3 +39,12 @@ Att hinna göra mer på headern, långsamt arbete.
 
 ### Vad ska jag göra nästa gång?
 Fortsätta främst på headern och resten av sidan.
+
+### v20
+### Vad vad gjorde jag idag?
+Lade till alla struktur block för startsidan, lade också till en knapp som jag stylade.
+### Vad gick mindre bra?
+Fattar inte hur jag får sidan att inte scrolla ner förbi min sida.
+
+### Vad ska jag göra nästa gång?
+Förhoppningsvis göra klart det mest med sidan. 
