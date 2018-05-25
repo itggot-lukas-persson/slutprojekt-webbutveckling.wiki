@@ -43,8 +43,18 @@ Fortsätta främst på headern och resten av sidan.
 ### v20
 ### Vad vad gjorde jag idag?
 Lade till alla struktur block för startsidan, lade också till en knapp som jag stylade.
+
 ### Vad gick mindre bra?
 Fattar inte hur jag får sidan att inte scrolla ner förbi min sida.
 
 ### Vad ska jag göra nästa gång?
 Förhoppningsvis göra klart det mest med sidan. 
+
+### v22
+### Vad vad gjorde jag idag?
+Lade till en massa bilder till sidan så som skor och en stor reklam bild på framsidan, fixade även för media query på startsidan.
+### Vad gick mindre bra?
+Att photoshopa en till bild som bara ska synas på desktop versionen av startsidan.
+
+### Vad ska jag göra nästa gång?
+N/A
