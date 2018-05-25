@@ -12,4 +12,6 @@ Val på startsidan om vilka sorts skor man vill se, blir en ny sida för varje s
 På mobilvarianten av sidan kommer jag använda domskript för en dropdown meny med transitions där det kommer att finnas val för sortering för skor.
 
 ## **Bildhantering:**
-Kommer att photoshoppa en bakgrundsbild för startsidan, kommer att slå ihop flera bilder, använda mig av maskar, lager och justeringslager. Möjligt att jag även kommer att lägga in alla skor i ett sprite-sheet      
+Kommer att photoshoppa en bakgrundsbild för startsidan, kommer att slå ihop flera bilder, använda mig av maskar, lager och justeringslager. Möjligt att jag även kommer att lägga in alla skor i ett sprite-sheet.
+
+(Använde inte spritesheet och lyckades inte med transitions på dropdownmenyn)      
